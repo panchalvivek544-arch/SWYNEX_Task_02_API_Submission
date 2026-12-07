@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal create request with all five fields,HTTP 201 and record created,HTTP 201 and record created,PASS,tests/test_api.py::test_normal_create; evidence/test-run.txt
+T02,Empty JSON object on create,HTTP 400 and missing fields reported,HTTP 400 and missing fields reported,PASS,tests/test_api.py::test_empty_input; evidence/test-run.txt
+T03,Unsupported status value,HTTP 422 and status rejected,HTTP 422 and invalid status rejected,PASS,tests/test_api.py::test_constraint_violation; evidence/test-run.txt
+T04,List seeded practice records,HTTP 200 and 24 records,HTTP 200 and 24 records,PASS,tests/test_api.py::test_list_seeded_records; evidence/test-run.txt
+T05,Update existing application status,HTTP 200 and updated status returned,HTTP 200 and status changed to closed,PASS,tests/test_api.py::test_status_update; evidence/test-run.txt
